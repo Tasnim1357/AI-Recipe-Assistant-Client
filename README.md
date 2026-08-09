@@ -1,4 +1,4 @@
-"""# 🍳 AI Recipe Assistant
+ 🍳 AI Recipe Assistant
 
 <p align="center">
   <strong>An AI-powered full-stack recipe assistant built with React, Vite, Django, and REST APIs.</strong>
