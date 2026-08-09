@@ -15,6 +15,7 @@ import UserRecipesIndex from "../Pages/Components/UserDashboard/UserRecipes/User
 import UserRecipeShow from "../Pages/Components/UserDashboard/UserRecipes/UserRecipeShow";
 import UserProfile from "../Pages/Components/UserDashboard/UserProfile/UserProfile";
 import DashboardHome from "../Pages/Components/UserDashboard/DashboardHome/DashboardHome";
+import RecipeCardDetails from "../Pages/Components/HomePages/RecipeDetails/RecipeCardDetails";
 
 
  export const router = createBrowserRouter([
@@ -25,6 +26,10 @@ import DashboardHome from "../Pages/Components/UserDashboard/DashboardHome/Dashb
       {
         path: "/",
         element: <HomePage></HomePage>
+      },
+      {
+        path: "/recipe/:id",
+        element: <RecipeCardDetails></RecipeCardDetails>
       },
       {
         path: "/login",
